@@ -1,6 +1,6 @@
 Profit Revolution is a popular automated trading robot aimed at people seeking to develop an alternative source of income through investments in cryptocurrency.
 
-The [Profit Revolution ](https://profit-revolution.org/ )algorithm, equipped with AI, uses statistical rules for technical analysis of the market based on historical data. The platform reportedly promises a winning percentage of up to 90% based on online reviews and user reviews.
+The [Profit Revolution ](https://profit-revolution.org/ ) algorithm, equipped with AI, uses statistical rules for technical analysis of the market based on historical data. The platform reportedly promises a winning percentage of up to 90% based on online reviews and user reviews.
 
 With the development of financial technologies, trading in the unstable cryptocurrency market is no longer limited to those who have many years of experience and free time.
 
