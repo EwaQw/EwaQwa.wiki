@@ -13,5 +13,6 @@ The main advantages of Multipoint:
 - Intuitive interface and ease of use. Even novice cybersecurity experts will easily master VulnPoint.
 
 This is a truly unique and effective program that will make the network invulnerable. The key advantage of the program is its ease of use.
+
 The original article: https://telegra.ph/Zero-Day-05-24
 
