@@ -22,6 +22,6 @@ You can add it to the game and it will automatically unlock all skin collections
 
 Fornite skinchanger is a handy tool for changing skins and creating a unique game style in a few clicks.  
 
-Skin changer is a program that allows you to use cosmetic items in CS 2. It is useful for players to know how to use a skin changer in CS 2, how safe the use of third–party software is for the account, what sanctions the developer can impose for using the software.
+Skin changer is a program that allows you to use cosmetic items. It is useful for players to know how to use a skin changer, how safe the use of third–party software is for the account, what sanctions the developer can impose for using the software.
 
 The original article: https://telegra.ph/Fortnite-skin-changer-06-09-3
