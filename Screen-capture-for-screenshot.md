@@ -1,6 +1,6 @@
 The easiest way to save information from the Desktop, from the application is to create a screenshot. The scope of screenshots is much wider than it might seem at first glance: these are all kinds of instructions, documentation, notes on the site, prompt assistance to colleagues and friends, reports. 
 
-[Screen capture for Windows](https://screenpixel.org/)   is a useful skill for users. High–quality screen capture - allows you to get clear and detailed screenshots with ease. No more fiddling with awkward keyboard shortcuts. A convenient editor is built right into the program, you can add annotations, arrows, text and other elements for clarity.
+[Screen capture for Windows](https://screenpixel.org/)    is a useful skill for users. High–quality screen capture - allows you to get clear and detailed screenshots with ease. No more fiddling with awkward keyboard shortcuts. A convenient editor is built right into the program, you can add annotations, arrows, text and other elements for clarity.
 
 To get a full-screen screenshot, the Print Screen key is used, the Alt+Print Screen combination is used to capture the window of the active application. 
 
