@@ -1,6 +1,6 @@
 Joom is an online store where customers can purchase popular goods from China at low prices.
 
-The range of products on the website [joom.com](https://www.joom.com/en)  It is represented by hundreds of thousands of titles, neatly distributed in catalogs. The choice of products on the service is only encouraging. Users say that here you can find a lot of useful and amazing things for yourself and for home. 
+The range of products on the website [joom.com](https://www.joom.com/en)  it is represented by hundreds of thousands of titles, neatly distributed in catalogs. The choice of products on the service is only encouraging. Users say that here you can find a lot of useful and amazing things for yourself and for home. 
 
 To quickly find the right product, you can use the search or apply special filters in the catalog sections.
 
