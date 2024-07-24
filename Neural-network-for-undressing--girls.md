@@ -1,6 +1,6 @@
 You can always look at three things: how the fire burns, how the water flows and how scandalous news about stars appears. Ordinary people are especially interested in naked celebrities, so it is not surprising that neural networks that can undress girls in photos attract everyone's attention. How to get “nudity” from artificial intelligence you will learn now 
  
-But if there is a request, there will be a solution. Recently, a new project of the xNudes AI https://xnudes.ai/ neural network was posted online so that the neural network could “undress” the girls in the photo.  
+But if there is a request, there will be a solution. Recently, a new project of the [xNudes AI](https://xnudes.ai)  neural network was posted online so that the neural network could “undress” the girls in the photo.  
 
 After you deploy the neural network on your computer, all that remains is to upload the treasured photo, enter the query “nude body, nude breasts” and sketch the clothes that need to be removed. 
  
