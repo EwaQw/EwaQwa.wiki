@@ -1,4 +1,4 @@
-Today, Nax Jets in Switzerland is your ideal partner in the world of business aviation. Empty leg flightdeals at affordable prices from the company can be viewed on the website https://nax-jets.com/
+Today, Nax Jets in Switzerland is your ideal partner in the world of business aviation. [Empty leg flight deals   ](https://nax-jets.com/) at affordable prices from the company can be viewed on the website.
 
 Luxury jet fire has the following advantages:
 
