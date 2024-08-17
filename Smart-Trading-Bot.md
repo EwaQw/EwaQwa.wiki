@@ -1,6 +1,6 @@
 A trading bot is a program designed to perform certain operations. In the world of cryptocurrencies, it can independently trade, notify about the price (increase or decrease), open or close transactions.
 
-[Smard Trading Bot ](https://smard.club/ ) is an automated software tool designed for buying and selling in financial markets based on pre—set parameters in order to make a profit.
+[Smard Trading Bot ](https://smard.club/ )  is an automated software tool designed for buying and selling in financial markets based on pre—set parameters in order to make a profit.
 
 Common strategies for trading bots include trend trading, arbitrage, scalping, momentum trading, reversal trading, news trading and dollar value averaging.
 Smard Trading Bot provides numerous advantages, including the ability to trade around the clock, avoid making impulsive trading decisions, speed up transaction processing and analyze a huge amount of data at the same time.
