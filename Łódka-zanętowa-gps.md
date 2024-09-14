@@ -11,3 +11,4 @@ Zastosowany statek D18B GPS jest wyposażony w 3 tace na przynęty. Zmodernizowa
 Nawigacja gps Łódź zanętowa płynnie i cicho. Do naciskania i innych celów i może płynąć w jednym ustalonym kierunku po naciśnięciu przycisku automatycznego odtwarzania w prawym górnym rogu kontrolera.
 
 Oryginalny artykuł: https://telegra.ph/%C5%82%C3%B3dka-zan%C4%99towa-09-14
+
