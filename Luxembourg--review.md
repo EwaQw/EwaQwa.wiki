@@ -2,7 +2,7 @@ In the modern world, when information has become available within a click, the i
 
 One of these sites, where you can read and write reviews, offers unique advantages that make it an indispensable tool for both consumers and businesses.
 
-First, the platform provides users with the opportunity to share their experiences. Thanks to this, potential customers can easily find information about an Avis company,  entreprise or service before making a choice. We all know how important it is to be able to get to know other people's opinions, and feedback helps to avoid unwanted disappointments. Entreprise
+First, the platform provides users with the opportunity to share their experiences. Thanks to this, potential customers can easily find information about an Avis company,  entreprise or service before making a choice. We all know how important it is to be able to get to know other people's opinions, and feedback helps to avoid unwanted disappointments. 
 
 Secondly, “Recommend.lu ” it helps to create a healthy competitive environment. Companies seeking to receive positive feedback and a high rating will be more attentive to the quality of their services. This leads to higher standards in the industry and increases the level of service. People are starting to trust local businesses more, because they can read reviews from their real customers.
 
