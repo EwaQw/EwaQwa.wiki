@@ -1,4 +1,4 @@
-Welcome to "iLuvMe " in Dubai – your ideal home beauty salon in the UAE. The women's beauty salon offers VIP home service that will make your beauty moments truly unforgettable.
+Welcome to iLuvMe  in Dubai – your ideal home beauty salon in the UAE. The women's beauty salon offers VIP home service that will make your beauty moments truly unforgettable.
 
 [Beauty salon in Business Bay](https://iluvme.ae/) in the UAE creates an atmosphere of comfort and true feminine charm. The salon specializes in women's procedures, providing first-class beauty services, from makeup and permanent makeup to hairdressing services. Experienced craftsmen are ready to please you with stylish hair coloring and eyelash extensions so that you feel confident and attractive at any time.
 
