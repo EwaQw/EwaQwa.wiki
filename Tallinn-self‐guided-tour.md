@@ -1,4 +1,4 @@
-[Tallinn self-guided tour    ](Tallinn travel tips Things to do in Tallinn   ) is an exciting spectacle full of vivid impressions and unique places. This beautiful city combines a medieval atmosphere and modern comfort, making it ideal for exploring.
+Tallinn self-guided tour https://markyourlandingspot.com/travel/estonia/tallinn/ is an exciting spectacle full of vivid impressions and unique places. This beautiful city combines a medieval atmosphere and modern comfort, making it ideal for exploring.
 
 Best places to visit in Tallinn: 
 
