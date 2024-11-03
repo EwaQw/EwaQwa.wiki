@@ -5,7 +5,8 @@ For some car buyers, PCP means the opportunity to purchase a higher-quality car 
 
 After changes in the procedure for calculating taxes on official cars, it has become a popular option for small businesses and the mass consumer market. 
 
-In essence, PCP combines renting a vehicle for personal use with the more traditional method of buying in installments.
+In essence, PCP combines renting a vehicle for personal use with the more traditional method of buying in installments, for more information, follow the link  https://carfinancemax.com/
+
 Instead of paying equal amounts over a certain period of time to buy a car, when buying in installments, you make an initial payment and pay smaller monthly payments until the end of the contract period. At this point, you have the opportunity to make the last "down payment" to immediately buy a car. Or you can return it without additional obligations, sell it or even exchange it.
 
 How does PCP work?
