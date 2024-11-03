@@ -1,7 +1,7 @@
 The popularity of PCP has increased dramatically in recent years. In fact, about 80% of new and used cars use PCP. But do you know how it works?
 For some car buyers, PCP means the opportunity to purchase a higher-quality car at a lower monthly cost. But PCP can be complicated, and buyers may not know that if they want to terminate the contract, they may incur large costs and fines.
 
-PCP Car Finance is short for Personal Contract Purchase. It appeared in the late 2000s. 
+[PCP Car Finance](https://carfinancemax.com/car-finance/pcp/) is short for Personal Contract Purchase. It appeared in the late 2000s. 
 
 After changes in the procedure for calculating taxes on official cars, it has become a popular option for small businesses and the mass consumer market. 
 
