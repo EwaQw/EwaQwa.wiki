@@ -37,7 +37,7 @@ App integration and compliance
 
 Contact Information:
 
-Website: mobian.studio
+Website: https://mobian.studio
 
 LinkedIn: linkedin.com/company/mobian-studio
 
