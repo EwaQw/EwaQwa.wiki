@@ -2,7 +2,7 @@ Dating apps have revolutionized how people connect and build relationships, maki
 
 Website: https://mobian.studio/
 
-1. Mobian
+1. https://mobian.studio/ 
 Mobian is a custom software development company specializing in mobile applications for diverse industries such as MedTech and FinTech. Their core strength lies in building tailored apps that meet the unique requirements of each client. With a skilled team, Mobian ensures each project is developed with a high level of precision and flexibility, offering robust and user-friendly solutions.
 
 The company’s focus is on providing clients with transparency and adaptability throughout the development process. Mobian utilizes detailed reporting and modern UX design to enhance user satisfaction, ensuring full collaboration and client involvement. Their comprehensive services help companies meet their technological needs while maintaining a high standard of data security and regulatory compliance.
@@ -138,7 +138,7 @@ Their range of services includes developing dating apps for LGBTQ+, ethnic, and 
 
  Contact Information:
 
-- Website: moontechnolabs.com
+- Website: https://mobian.studio/
 
 - Email: sales@moontechnolabs.com
 
