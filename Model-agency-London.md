@@ -5,4 +5,5 @@ London, as one of the world's fashion capitals, attracts many ambitious models a
 Model agency UK Metro, one of the leading modeling agencies, which has established itself as an incubator for new faces in the industry. It aims to create a unique image of its models and actively uses social media to ensure their visibility among customers and fans. 
 
 The agency is actively looking for not only classic beauty, but also individuality, which allows models to stand out among large groups and attract attention on the international stage.
+
 The original article: https://telegra.ph/Models-London-12-25 
