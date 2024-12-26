@@ -4,4 +4,4 @@ Pottery Studio in Los Angeles offers [pottery classes](https://www.pottery-la.co
 
 Pottery classes near me can be a wonderful opportunity for social activity and creativity. Group classes promote the exchange of ideas and inspiration, creating a space for communication and new acquaintances. In the process of molding and firing, clay turns into art, and the process itself becomes a meditative experience that can help you relax and take your mind off everyday worries.
 
-The original article:https://telegra.ph/Pottery-classes-in-Los-Angeles-12-26 
+The original article: https://telegra.ph/Pottery-classes-in-Los-Angeles-12-26 
