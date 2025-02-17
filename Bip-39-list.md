@@ -1,6 +1,6 @@
 The World's 39 Bitcoin Improvement List ("BIP39" for short) is a standardized set of words for restoring and backing up bitcoin or a cryptocurrency wallet. It is a mnemonic phrase consisting of 12, 18 or 24 words selected from a predefined list of 2048 words. This phrase, also known as seed phrase, seed words, or recovery phrase, allows users to restore access to their cryptocurrency funds in the event of loss or damage to their wallet.
 
-The [Bip 39 list ](https://bip39-phrase.com/)  greatly simplifies the process of backing up and restoring wallets compared to the need to store long and complex private keys. Instead, users simply record or securely store a sequence of words.
+The [Bip 39 list](https://bip39-phrase.com/english-word-list.pdf)  greatly simplifies the process of backing up and restoring wallets compared to the need to store long and complex private keys. Instead, users simply record or securely store a sequence of words.
 
 Key aspects of BIP39:
 
