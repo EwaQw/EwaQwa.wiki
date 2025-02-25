@@ -1,6 +1,6 @@
 In an era of rapid technological development, artificial intelligence (AI) continues to amaze the imagination with its limitless possibilities. We present to your attention an overview of three innovative projects that use AI in the field of image processing, opening up a space for users to experiment and obtain unexpected visual results.
 
-[xnudes.app](https://xnudes.app/ru)
+1. [xnudes.app](https://xnudes.app/ru)
 
 
 
