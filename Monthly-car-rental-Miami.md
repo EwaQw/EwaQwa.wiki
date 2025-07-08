@@ -2,7 +2,7 @@ Miami is a city of sunshine, beaches, and freedom.
 
 If you're planning to stay here for a while - whether it's a month, three months, or half a year - renting a car isn't just convenient, it's essential. Only a personal rental car gives you true independence from taxis and public transportation.
 
-CarForLong https://carforlong.com/ specializes in long-term car rentals - starting from one month and up. We serve all of Florida, with a conveniently located office in Miami:
+CarForLong specializes in long-term car rentals - starting from one month and up. We serve all of Florida, with a conveniently located office in Miami:
 12931 NW 27th Ave, Miami, FL 33167, USA
  
 Our fleet includes sedans, hybrids, electric vehicles, SUVs, minivans, and convertibles - all well-maintained and regularly serviced.
