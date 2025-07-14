@@ -9,4 +9,5 @@ After selecting several potential options, it is necessary to organize the views
 The final stage is the signing of the lease agreement. Carefully study all the points, especially regarding the terms of payment, the liability of the parties and the possibility of termination of the contract. If necessary, consult with a lawyer specializing in commercial real estate.
 
 Renting an office in New York is an investment in the future of your company. Choosing the right office space will become a reliable foundation for the growth and prosperity of your business in this dynamic and competitive city.
-The original article:[https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa](https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa?source=share)
+
+The original article: [https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa](https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa?source=share)
