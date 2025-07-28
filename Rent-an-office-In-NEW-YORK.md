@@ -10,4 +10,4 @@ The final stage is the signing of the lease agreement. Carefully study all the p
 
 Renting an office in New York is an investment in the future of your company. Choosing the right office space will become a reliable foundation for the growth and prosperity of your business in this dynamic and competitive city.
 
-The original article: [https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa](https://www.tumblr.com/bbsbss/789035563032494080/rent-an-office-in-nyc-usa?source=share)
+The original article: [https://www.tumblr.com/laraliim/790306360429608960/rent-an-office-in-nyc-usa](https://www.tumblr.com/laraliim/790306360429608960/rent-an-office-in-nyc-usa?source=share)
