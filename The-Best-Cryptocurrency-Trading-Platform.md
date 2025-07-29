@@ -14,7 +14,7 @@ The rating of crypto exchanges is usually based on a number of key criteria, inc
 
 - Customer Support: Prompt and qualified user support helps to solve emerging issues and problems.
 
-Regulation: The availability of licenses and compliance with regulatory requirements increase trust in the platform.
+- Regulation: The availability of licenses and compliance with regulatory requirements increase trust in the platform.
 
 The Best Cryptocurrency Trading Platform: Individual Choice:
 
