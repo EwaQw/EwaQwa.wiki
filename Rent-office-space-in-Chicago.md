@@ -1,4 +1,4 @@
-Chicago, a city pulsating with innovation and opportunity, stands as a prime location for businesses seeking to establish or expand their presence. Finding the ideal [Chicago office space for lease](https://rentofficetoday.com/en/city/offi) is a critical step in unlocking your company's potential within this vibrant metropolis.
+Chicago, a city pulsating with innovation and opportunity, stands as a prime location for businesses seeking to establish or expand their presence. Finding the ideal [Chicago office space for lease](https://rentofficetoday.com/en/city/offices-in-chicago/) is a critical step in unlocking your company's potential within this vibrant metropolis.
 
 Navigating the Chicago Office Market
 
